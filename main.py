@@ -1,15 +1,15 @@
-"""Houseplant Census Day, written to /output/entry.txt.
+"""Pocket Treasure Day, written to /output/entry.txt.
 
 The holiday is a name plus one celebration anyone can do today:
-count every plant you own, name the one you have been neglecting,
-and water it like an apology it can actually use.
+empty every coat pocket, line up the receipts and coins like
+archaeology, and spend the found money on something warm.
 """
 
 import os
 
 HOLIDAY = (
-    "Houseplant Census Day: count every plant you own, name the one "
-    "you've been neglecting, and water it like an apology."
+    "Pocket Treasure Day: empty every coat pocket, line up the "
+    "receipts and coins, and spend the found money on something warm."
 )
 GATE_MAX = 140
 OUTPUT_PATH = "/output/entry.txt"
