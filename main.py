@@ -1,15 +1,15 @@
-"""Compliment a Stranger's Shoes Day, written to /output/entry.txt.
+"""Houseplant Census Day, written to /output/entry.txt.
 
 The holiday is a name plus one celebration anyone can do today:
-find one pair of shoes you genuinely like, tell the stranger so,
-and walk away before the moment turns awkward.
+count every plant you own, name the one you have been neglecting,
+and water it like an apology it can actually use.
 """
 
 import os
 
 HOLIDAY = (
-    "Compliment a Stranger's Shoes Day: find one pair you genuinely "
-    "like, say so, and walk away before it gets weird."
+    "Houseplant Census Day: count every plant you own, name the one "
+    "you've been neglecting, and water it like an apology."
 )
 GATE_MAX = 140
 OUTPUT_PATH = "/output/entry.txt"
