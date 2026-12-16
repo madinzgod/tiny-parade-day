@@ -1,10 +1,10 @@
-"""Tiny Parade Day: one invented holiday, written to /output/entry.txt."""
+"""Sock Reunion Day: one invented holiday, written to /output/entry.txt."""
 
 import os
 
 HOLIDAY = (
-    "Tiny Parade Day: march once around your kitchen, spoon held "
-    "high, saluting every appliance that showed up today."
+    "Sock Reunion Day: pair every lonely sock in the drawer, then "
+    "wear the two that missed each other most."
 )
 
 
