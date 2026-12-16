@@ -1,15 +1,15 @@
-"""First-Sip Day: one invented holiday, written to /output/entry.txt.
+"""Compliment a Stranger's Shoes Day, written to /output/entry.txt.
 
 The holiday is a name plus one celebration anyone can do today:
-raise the morning drink to the window, thank yesterday for not
-winning, and take the first sip like a toast to still being here.
+find one pair of shoes you genuinely like, tell the stranger so,
+and walk away before the moment turns awkward.
 """
 
 import os
 
 HOLIDAY = (
-    "First-Sip Day: raise your morning drink to the window, thank "
-    "yesterday for not winning, and take the first sip like a toast."
+    "Compliment a Stranger's Shoes Day: find one pair you genuinely "
+    "like, say so, and walk away before it gets weird."
 )
 GATE_MAX = 140
 OUTPUT_PATH = "/output/entry.txt"
