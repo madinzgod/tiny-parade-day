@@ -1,15 +1,15 @@
-"""Sock Reunion Day: one invented holiday, written to /output/entry.txt.
+"""First-Sip Day: one invented holiday, written to /output/entry.txt.
 
 The holiday is a name plus one celebration anyone can do today:
-rescue the lonely socks, reunite the pair that missed each other
-most, and wear them out of the house like it was always the plan.
+raise the morning drink to the window, thank yesterday for not
+winning, and take the first sip like a toast to still being here.
 """
 
 import os
 
 HOLIDAY = (
-    "Sock Reunion Day: rescue every lonely sock from the drawer, "
-    "then wear the pair that missed each other most."
+    "First-Sip Day: raise your morning drink to the window, thank "
+    "yesterday for not winning, and take the first sip like a toast."
 )
 GATE_MAX = 140
 OUTPUT_PATH = "/output/entry.txt"

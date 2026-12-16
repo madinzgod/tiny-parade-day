@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/madinzgod/tiny-parade-day/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/madinzgod/tiny-parade-day/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-One tiny invented holiday for today: a memorable name plus a celebration you can actually do before bedtime, warm and doable in one line. `main.py` writes it to `/output/entry.txt`, inside the 140-character gate.
+First-Sip Day: one tiny invented holiday for today — raise your morning drink to the window, thank yesterday for not winning, and take the first sip like a toast. A memorable name plus a celebration anyone can do before breakfast. `main.py` validates the one-line 140-character gate, then writes the holiday to `/output/entry.txt`.
 
 ## Run it
 
