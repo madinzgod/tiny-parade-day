@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/madinzgod/tiny-parade-day/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/madinzgod/tiny-parade-day/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-Tiny Parade Day is a 112-character invented holiday: one lap of your kitchen, spoon held high, saluting every appliance that showed up today. The program writes it to `/output/entry.txt`.
+One tiny invented holiday for today: a memorable name plus a celebration you can actually do before bedtime, warm and doable in one line. `main.py` writes it to `/output/entry.txt`, inside the 140-character gate.
 
 ## Run it
 

@@ -3,8 +3,8 @@
 import os
 
 HOLIDAY = (
-    "Sock Reunion Day: pair every lonely sock in the drawer, then "
-    "wear the two that missed each other most."
+    "Sock Reunion Day: rescue every lonely sock from the drawer, "
+    "then wear the pair that missed each other most."
 )
 
 
